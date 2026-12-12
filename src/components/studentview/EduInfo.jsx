@@ -27,9 +27,9 @@ export default function EduInfo({ data }) {
               >
                 <div className="flex items-center gap-2 font-bold text-[16px] md:text-[20px] leading-tight print:text-[13px]">
                   <span className="font-black">৪.</span>
-                  <span>পড়াশুনার তথ্য</span>
+                  <span>সম্পন্ন হওয়া পড়াশুনার তথ্য</span>
                   <span className="font-[Arial,Helvetica,sans-serif] text-[0.85em]">
-                    (EDUCATIONAL INFORMATION)
+                    (Completed/Last Educational Information)
                   </span>
                 </div>
               </th>

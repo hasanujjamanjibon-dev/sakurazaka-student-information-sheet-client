@@ -35,7 +35,7 @@ const CurrentEducationalInformation = () => {
         <h2 className="text-white font-bold text-sm sm:text-base md:text-lg">
           ৫. বর্তমান পড়াশুনার ইনফরমেশন{" "}
           <span className="font-semibold">
-            (CurrentEducational Information)
+            (Current Educational Information)
           </span>
         </h2>
       </div>
