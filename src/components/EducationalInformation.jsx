@@ -45,8 +45,10 @@ const EducationalInformation = () => {
       {/* Header */}
       <div className="bg-red-800 px-4 py-3">
         <h2 className="text-white font-bold text-sm sm:text-base md:text-lg">
-          ৪. পড়াশুনার ইনফরমেশন{" "}
-          <span className="font-semibold">(Educational Information)</span>
+          ৪. সম্পন্ন হওয়া পড়াশুনার তথ্য{" "}
+          <span className="font-semibold">
+            (Completed/Last Educational Information)
+          </span>
         </h2>
       </div>
 
